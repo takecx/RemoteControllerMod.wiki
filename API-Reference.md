@@ -6,11 +6,11 @@ Port No: `14711`
 ## Socket Connection
 Port No: `14712`
 
-## API
+# API
 
-### Command
+## Command
 
-#### `world.getPlayerIds`
+### `world.getPlayerIds`
 
 Get player IDs.
 
@@ -18,10 +18,10 @@ Get player IDs.
 world.getPlayerIds()
 ```
 
-##### Argument
+#### Argument
 - None
 
-##### Return
+#### Return
 - Player IDs separated "|"
 
 [Return example]
@@ -31,7 +31,7 @@ world.getPlayerIds()
 ```
 
 
-#### `world.getBlockWithData`
+### `world.getBlockWithData`
 
 Get block info at specified coordinate.
 
@@ -39,12 +39,12 @@ Get block info at specified coordinate.
 world.getBlockWithData(x, y, z)
 ```
 
-##### Argument
+#### Argument
 - `x`: x-coordinate
 - `y`: y-coordinate
 - `z`: z-coordinate
 
-##### Return
+#### Return
 - Block Info at specified coordinate.
 
 [Return example]
@@ -63,7 +63,7 @@ Returned `blockID, blockData`
 block.minecraft.stone
 ```
 
-#### `world.setBlock`
+### `world.setBlock`
 
 Set specified block at specified coordinate.
 
@@ -72,7 +72,7 @@ Set specified block at specified coordinate.
 world.setBlock(x, y, z, blockID, blockData)
 ```
 
-##### Argument
+#### Argument
 - `x`: x-coordinate
 - `y`: y-coordinate
 - `z`: z-coordinate
@@ -84,17 +84,17 @@ world.setBlock(x, y, z, blockID, blockData)
 world.setBlock(x, y, z, itemID)
 ```
 
-##### Argument
+#### Argument
 - `x`: x-coordinate
 - `y`: y-coordinate
 - `z`: z-coordinate
 - `itemID`: string Item ID
 
-##### Return
+#### Return
 - None
 
 
-#### `world.setBlocks`
+### `world.setBlocks`
 
 Set specified block at specified region.
 
@@ -104,7 +104,7 @@ Set specified block at specified region.
 world.setBlocks(startX, startY, startZ, endX, endY, endZ, blockID, blockData)
 ```
 
-##### Argument
+#### Argument
 - `startX`: start x-coordinate for filled region
 - `startY`: start y-coordinate for filled region
 - `startZ`: start z-coordinate for filled region
@@ -120,7 +120,7 @@ world.setBlocks(startX, startY, startZ, endX, endY, endZ, blockID, blockData)
 world.setBlocks(startx, starty, startz, endx, endy, endz, itemID)
 ```
 
-##### Argument
+#### Argument
 - `startX`: start x-coordinate for filled region
 - `startY`: start y-coordinate for filled region
 - `startZ`: start z-coordinate for filled region
@@ -129,10 +129,10 @@ world.setBlocks(startx, starty, startz, endx, endy, endz, itemID)
 - `endZ`: end z-coordinate for filled region
 - `itemID`: string Item ID
 
-##### Return
+#### Return
 - None
 
-#### `world.spawnEntity`
+### `world.spawnEntity`
 
 Spawn specified entity at the specified coordinate.
 
@@ -140,46 +140,46 @@ Spawn specified entity at the specified coordinate.
 world.spawnEntity(entityName, x, y, z)
 ```
 
-##### Argument
+#### Argument
 - `entityName`: entity name
 - `x`: x-coordinate
 - `y`: y-coordinate
 - `z`: z-coordinate
 
-##### Return
+#### Return
 - `None`
 
-#### `world.changeWeather`
+### `world.changeWeather`
 
-#### `world.changeGameMode`
+### `world.changeGameMode`
 
-#### `world.changeDifficulty`
+### `world.changeDifficulty`
 
-#### `world.spawnParticle`
+### `world.spawnParticle`
 
-#### `entity.getPos`
+### `entity.getPos`
 
-#### `entity.setPos`
+### `entity.setPos`
 
-#### `chat.post`
+### `chat.post`
 
-#### `giveEnchant`
+### `giveEnchant`
 
-### Agent
+## Agent
 
-#### `agent.summon`
+### `agent.summon`
 
-#### `agent.move`
+### `agent.move`
 
-#### `agent.stepForward`
+### `agent.stepForward`
 
-#### `agent.jumpForward`
+### `agent.jumpForward`
 
-#### `agent.rotate`
+### `agent.rotate`
 
-#### `player.getPos`
+### `player.getPos`
 
-#### `startStage`
+### `startStage`
 
-#### `moveCamera`
+### `moveCamera`
 
