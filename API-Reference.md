@@ -229,7 +229,7 @@ entity.getPos(playerID)
 
 [example]
 ```
-16, 56, -130
+16,56,-130
 ```
 
 ### `entity.setPos`
@@ -278,21 +278,95 @@ giveEnchant(enchantID, level)
 #### Return
 - None
 
-## Agent
+## Agent(`1.16.5` only)
 
 ### `agent.summon`
 
-### `agent.move`
+Summon agent at specified coordinate.
+
+```
+agent.summon(x, y, z)
+```
+
+#### Argument
+- `x`(int): x-coordinate
+- `y`(int): y-coordinate
+- `z`(int): z-coordinate
+
+#### Return
+- None
 
 ### `agent.stepForward`
 
+Step forward agent.
+
+```
+agent.stepForward()
+```
+
+#### Argument
+- None
+
+#### Return
+- None
+
 ### `agent.jumpForward`
+
+Jump forward agent.
+
+```
+agent.jumpForward()
+```
+
+#### Argument
+- None
+
+#### Return
+- None
 
 ### `agent.rotate`
 
+Rotate agent.
+
+```
+agent.rotate(direction)
+```
+
+#### Argument
+- `direction`(string): right, left, back
+
+#### Return
+- None
+
 ### `player.getPos`
+
+Get first player position.
+
+```
+player.getPos()
+```
+
+#### Argument
+- None
+
+#### Return
+- player position separated by comma.
+
+[example]
+```
+16,56,-130
+```
 
 ### `startStage`
 
-### `moveCamera`
+Start new stage.
 
+```
+startStage(stage)
+```
+
+#### Argument
+- `stage`(string): stage name.('1-1','1-2','1-3','1-4','1-5')
+
+#### Return
+- None
